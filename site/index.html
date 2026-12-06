@@ -59,6 +59,28 @@
     </div>
   </footer>
 
+  <!-- Assistente de IA (precisa do backend ai/ask.py rodando; sem ele, o widget avisa) -->
+  <div class="ai-widget">
+    <button type="button" class="ai-toggle" id="ai-toggle" aria-expanded="false" aria-controls="ai-panel">
+      Pergunte à IA
+    </button>
+    <section class="ai-panel" id="ai-panel" hidden aria-label="Assistente de ofertas">
+      <div class="ai-panel-header">
+        <h2>Pergunte à IA</h2>
+        <button type="button" class="ai-close" id="ai-close" aria-label="Fechar assistente">×</button>
+      </div>
+      <div class="ai-messages" id="ai-messages">
+        <div class="ai-message ai-message-ai">Oi! Pergunte sobre as ofertas do catálogo — ex.: “qual o monitor gamer mais barato em oferta?”</div>
+      </div>
+      <form class="ai-form" id="ai-form">
+        <label class="visually-hidden" for="ai-input">Sua pergunta</label>
+        <input type="text" id="ai-input" placeholder="Pergunte sobre as ofertas..." maxlength="500" autocomplete="off">
+        <button type="submit" id="ai-send">Enviar</button>
+      </form>
+    </section>
+  </div>
+
   <script src="app.js"></script>
+  <script src="ai-widget.js"></script>
 </body>
 </html>

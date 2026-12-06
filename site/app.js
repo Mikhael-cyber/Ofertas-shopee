@@ -64,6 +64,11 @@
       couponHtml = '<span class="card-coupon">Cupom: ' + escapeHtml(deal.coupon) + '</span>';
     }
 
+    var blurbHtml = '';
+    if (deal.ai_blurb) {
+      blurbHtml = '<p class="card-blurb">' + escapeHtml(deal.ai_blurb) + '</p>';
+    }
+
     var metaParts = [];
     if (deal.posted_at) metaParts.push('Postado em ' + escapeHtml(formatDateTime(deal.posted_at)));
     if (deal.source_channel) metaParts.push('via @' + escapeHtml(deal.source_channel));
@@ -79,6 +84,7 @@
           '<span class="card-category">' + escapeHtml(deal.category || 'Outros') + '</span>' +
         '</div>' +
         '<h3 class="card-title">' + escapeHtml(deal.title || 'Oferta sem título') + '</h3>' +
+        blurbHtml +
         '<div class="card-prices">' +
           '<span class="card-price">' + escapeHtml(formatPrice(deal.price)) + '</span>' +
           oldPriceHtml +

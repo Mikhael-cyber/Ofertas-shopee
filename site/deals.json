@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:45:18.802755+00:00",
+  "updated_at": "2026-12-06T06:00:26.504454+00:00",
   "deals": [
     {
       "id": "98c0c1987250",
@@ -11,7 +11,8 @@
       "category": "Eletrônicos",
       "source_channel": "Fraguas84Oficial",
       "posted_at": "2026-12-06T03:16:30+00:00",
-      "coupon": null
+      "coupon": null,
+      "ai_blurb": "Leve sua música para qualquer lugar com a potente Caixa de Som JBL Boombox 4 Bluetooth Portátil à Prova d'Água de 210W por R$ 1.903,00."
     },
     {
       "id": "33fd8892cd41",
@@ -23,7 +24,8 @@
       "category": "Eletrônicos",
       "source_channel": "nerdofertas",
       "posted_at": "2026-12-06T03:15:32+00:00",
-      "coupon": null
+      "coupon": null,
+      "ai_blurb": "Smart TV Hisense 43\" Full HD DLED com Wi-Fi, Bluetooth e HDR10 por apenas R$ 1.135,00."
     },
     {
       "id": "15e94e25a045",
@@ -35,7 +37,8 @@
       "category": "Eletrônicos",
       "source_channel": "nerdofertas",
       "posted_at": "2026-12-06T03:15:10+00:00",
-      "coupon": null
+      "coupon": null,
+      "ai_blurb": "Leve para casa a Smart TV HQ de 43 polegadas Full HD com tela sem bordas, Android 11 e design Slim por apenas R$ 1.147,00!"
     },
     {
       "id": "298b6068d39f",
@@ -47,7 +50,8 @@
       "category": "Eletrônicos",
       "source_channel": "nerdofertas",
       "posted_at": "2026-12-06T03:13:24+00:00",
-      "coupon": null
+      "coupon": null,
+      "ai_blurb": "Console PlayStation 5 Slim Edição Disk 1TB SSD por R$ 3.955,91 na Shopee."
     },
     {
       "id": "255cd288b15e",
@@ -59,7 +63,8 @@
       "category": "Eletrônicos",
       "source_channel": "Fraguas84Oficial",
       "posted_at": "2026-12-06T03:13:21+00:00",
-      "coupon": null
+      "coupon": null,
+      "ai_blurb": "Garanta já o seu Console PlayStation 5 Slim Edição Disk 1TB SSD por R$ 4.047,00 na Shopee!"
     },
     {
       "id": "bf79ac87aabe",
@@ -71,7 +76,8 @@
       "category": "Eletrônicos",
       "source_channel": "Fraguas84Oficial",
       "posted_at": "2026-12-06T03:07:32+00:00",
-      "coupon": null
+      "coupon": null,
+      "ai_blurb": "Garanta a Placa de Video Asus GeForce RTX 5060 Ti Dual OC de 8GB GDDR7 por apenas R$ 3.473,00."
     },
     {
       "id": "8508611f861e",
@@ -83,7 +89,8 @@
       "category": "Eletrônicos",
       "source_channel": "Fraguas84Oficial",
       "posted_at": "2026-12-06T03:04:56+00:00",
-      "coupon": null
+      "coupon": null,
+      "ai_blurb": "Leve a Placa de Vídeo Gamer Ninja NVIDIA GeForce RTX 2060 Super Ronin de 8GB GDDR6 com Ray Tracing e 256 Bits por apenas R$ 1.564,00."
     },
     {
       "id": "e4bdcb6e17c2",
@@ -95,7 +102,8 @@
       "category": "Eletrônicos",
       "source_channel": "Fraguas84Oficial",
       "posted_at": "2026-12-06T03:03:13+00:00",
-      "coupon": null
+      "coupon": null,
+      "ai_blurb": "Garanta já o seu Monitor Gamer Curvo ASUS TUF 34 WQHD de 250Hz por apenas R$ 1.625,00!"
     },
     {
       "id": "d2dd017d109b",
@@ -107,7 +115,8 @@
       "category": "Eletrônicos",
       "source_channel": "Fraguas84Oficial",
       "posted_at": "2026-12-06T03:02:11+00:00",
-      "coupon": null
+      "coupon": null,
+      "ai_blurb": "Garanta já a sua Placa de Vídeo NVIDIA GeForce MSI RTX 5060 8GB GDDR7 128BITS SHADOW 2X OC por R$ 3.053,00 na Shopee!"
     },
     {
       "id": "3564b187c9e0",
@@ -119,7 +128,8 @@
       "category": "Eletrônicos",
       "source_channel": "gpcrpromo",
       "posted_at": "2026-12-06T03:02:06+00:00",
-      "coupon": null
+      "coupon": null,
+      "ai_blurb": "Garanta o Monitor Gamer Curvo ASUS TUF de 34 polegadas com WQHD e 250Hz por apenas R$ 1.625,64."
     }
   ]
 }
