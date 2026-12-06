@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ofertas Shopee garimpadas de canais do Telegram: eletrônicos, games, casa, beleza e mais, com os melhores preços.">
+  <title>Ofertas Shopee — As melhores ofertas garimpadas pra você</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Ofertas Shopee</h1>
+      <p class="subtitle">As melhores ofertas garimpadas pra você — atualizadas direto dos canais do Telegram.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Buscar e filtrar ofertas">
+      <div class="search-row">
+        <label class="visually-hidden" for="search">Buscar produto</label>
+        <input type="search" id="search" placeholder="Buscar produto... ex.: fone, controle, tênis" autocomplete="off">
+        <label class="visually-hidden" for="sort">Ordenar ofertas</label>
+        <select id="sort">
+          <option value="recent">Mais recentes</option>
+          <option value="price-asc">Menor preço</option>
+        </select>
+      </div>
+      <div class="chips" id="category-chips" role="group" aria-label="Filtrar por categoria">
+        <!-- Chips gerados pelo app.js a partir das categorias presentes nos dados -->
+      </div>
+      <p class="updated" id="updated-at" aria-live="polite"></p>
+    </section>
+
+    <section aria-label="Lista de ofertas">
+      <div class="deals-grid" id="deals-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>Nenhuma oferta encontrada. Tente outra busca ou outra categoria.</p>
+      <p class="error-state" id="error-state" hidden>
+        Não foi possível carregar as ofertas agora. Verifique sua conexão e tente novamente — ou abra o site por um servidor local, pois o arquivo de ofertas pode não carregar ao abrir o HTML direto pelo navegador.
+      </p>
+    </section>
+
+    <section class="how-it-works" aria-labelledby="how-title">
+      <h2 id="how-title">Como funciona</h2>
+      <p>
+        Nossas ofertas são garimpadas de canais do Telegram que compartilham promoções da Shopee.
+        A gente reúne os melhores achados aqui, com preço, categoria e link direto para a loja.
+        Os preços podem mudar a qualquer momento — então, achou algo bom, aproveita!
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        Aviso: os preços e a disponibilidade dos produtos podem mudar sem aviso prévio.
+        Os links deste site são links de afiliado: ao comprar por eles, podemos receber uma comissão, sem custo extra para você.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
